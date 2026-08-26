@@ -1,3 +1,5 @@
+
+
 # GraphQL-Scala
 
 This is a Scala port from the JavaScript code of the [reference implementation
@@ -35,7 +37,7 @@ describes a simple set of GraphQL examples.
 
 ### Using GraphQL-Scala
 
-Download the source code and build using [SBT](http://www.scala-sbt.org/).
+Download the source code, then build it using [SBT](http://www.scala-sbt.org/) by running `sbt test`.
 
 TODO(philix): publish on Maven
 
